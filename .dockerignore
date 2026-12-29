@@ -1,0 +1,25 @@
+
+# Build artifacts
+**/bin/
+**/obj/
+
+# Git
+.git/
+.github/
+
+# IDE files
+.vs/
+.idea/
+*.user
+*.suo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Development settings
+appsettings.Development.json
+
+# Temporary files
+*.log
